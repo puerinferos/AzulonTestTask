@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a93091236e844f6f90431facec9cbfe1, type: 3}
+  m_Name: LootTable_Slime
+  m_EditorClassIdentifier: Assembly-CSharp::LootTableDefinition
+  entries:
+  - item: {fileID: 11400000, guid: 428c3f198b569044eb43975e8b092390, type: 2}
+    weight: 15
+  - item: {fileID: 11400000, guid: f660d319e2b3c8f45a74226932901da0, type: 2}
+    weight: 25
+  - item: {fileID: 11400000, guid: fa2525680f6822748ac8598dcfed8f4c, type: 2}
+    weight: 35
+  - item: {fileID: 11400000, guid: caad6a626f064f04bac9ff595874b123, type: 2}
+    weight: 10
